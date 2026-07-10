@@ -1,279 +1,307 @@
 <!DOCTYPE html>
-<html>
+<html lang="si">
 
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <title>භික්ෂු ප්‍රාතිමෝක්ෂය</title>
 
+  <!-- Bootstrap CSS CDN -->
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css">
+  <!-- Scrollbar Custom CSS -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/malihu-custom-scrollbar-plugin/3.1.5/jquery.mCustomScrollbar.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Sinhala:wght@800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.2/font/bootstrap-icons.css" integrity="sha384-b6lVK+yci+bfDmaY1u0zE8YYJt0TZxLEAFyYSLHId4xoVvsrQu3INevFKo+Xir8e" crossorigin="anonymous" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="icon" type="image/png" sizes="96x96" href="https://i.postimg.cc/sX3pFh2v/logo.png">
 
-             <!-- Bootstrap CSS CDN -->
-    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css">
-             <!-- Scrollbar Custom CSS -->
-    <link rel="stylesheet"
-    href="https://cdnjs.cloudflare.com/ajax/libs/malihu-custom-scrollbar-plugin/3.1.5/jquery.mCustomScrollbar.min.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
-    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Sinhala:wght@800&display=swap" rel="stylesheet">
-    <link rel="icon" type="logo.png" size="96x96" href="https://drive.google.com/drive/u/0/folders/1bgZLJykF0uHL0gjpF6zlwzFYgnSPUvX9"> 
-            <!--===================Dark2===============================-->
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.2/font/bootstrap-icons.css"
-    integrity="sha384-b6lVK+yci+bfDmaY1u0zE8YYJt0TZxLEAFyYSLHId4xoVvsrQu3INevFKo+Xir8e" crossorigin="anonymous" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <!-- <link rel="icon" href="https://i.postimg.cc/sX3pFh2v/logo.png"> -->
-    <link rel="icon" href="favicon.ico" type="image/fa fa-home">
-    <link i class="fa far fa-bell" rel="icon" href="https://fontawesome.com/icons/atom?f=classic&s=light" type="image/fa far fa-bell">
-            <!-- <i class="fa far fa-bell"></i> -->
-            <!-- <link rel="icon" href="fa fa-home"> -->
-    <link rel="icon" type="imge/png" size="96x96" href="https://i.postimg.cc/sX3pFh2v/logo.png"> 
-   <!-- _______________________________________________________________________________________________________________ -->
+  <style>
+    @import "https://fonts.googleapis.com/css?family=Poppins:300,400,500,600,700";
 
-<style>
+    .p-6 {
+      font-size: 1.7rem;
+      color: #828deb;
+    }
+    .smn, h5 {
+      color: rgb(175, 117, 184);
+      font-family: 'Noto Serif Sinhala', serif;
+    }
+    body {
+      background-color: #16011dfc;
+      font-family: 'Poppins', sans-serif; 
+      font-family: 'Noto Serif Sinhala', serif;
+      color: #ffffff;
+      transition: background-color 0.3s, color 0.3s;
+    }
+    p {
+      font-family: 'Poppins', sans-serif;
+      font-size: 1.1em;
+      font-weight: 300;
+      line-height: 1.7em;
+      color: #ffffffe8;
+    }
+    a, a:hover, a:focus {
+      color: inherit;
+      text-decoration: none;
+      transition: all 0.3s;
+    }
+    .box {
+      padding: 15px 10px;
+      background: #23013fbc;
+      border: none;
+      border-radius: 0;
+      margin-bottom: 20px;
+      box-shadow: 1px 1px 2px rgba(105, 0, 100, 0.959);
+      transition: background-color 0.3s;
+    }
+    .navbar {
+      padding: 15px 10px;
+      background: #34035c;
+      border: none;
+      border-radius: 0;
+      margin-bottom: 20px;
+      box-shadow: 2px 2px 3px rgba(0, 0, 0, 0.959);
+      transition: background-color 0.3s;
+    }
+    .navbar-btn {
+      box-shadow: none;
+      outline: none !important;
+      border: none;
+    }
+    .line {
+      width: 100%;
+      height: 1px;
+      border-bottom: 1px dashed #44047a;
+      margin: 40px 0;
+    }
 
-@import "https://fonts.googleapis.com/css?family=Poppins:300,400,500,600,700";
+    /* SIDEBAR STYLE */
+    #sidebar {
+      width: 200px;
+      position: fixed;
+      top: 0;
+      left: -250px;
+      height: 100vh;
+      z-index: 1050;
+      background: #300950;
+      color: #dfd4e5;
+      transition: all 0.3s;
+      overflow-y: auto;
+      box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.5);
+    }
+    #sidebar.active {
+      left: 0;
+    }
+    #dismiss {
+      width: 35px;
+      height: 35px;
+      line-height: 35px;
+      text-align: center;
+      background: #80528b;
+      position: absolute;
+      top: 10px;
+      right: 10px;
+      cursor: pointer;
+      transition: all 0.3s;
+      border-radius: 50%;
+    }
+    #dismiss:hover {
+      background: #d404c3e5;
+      color: rgba(255, 167, 3, 0.973);
+    }
+    .overlay {
+      position: fixed;
+      width: 100vw;
+      height: 100vh;
+      background: rgba(50, 0, 98, 0.7);
+      z-index: 1040;
+      display: none;
+      top: 0;
+      left: 0;
+    }
+    #sidebar .sidebar-header {
+      padding: 20px;
+      background: #80528b;
+      margin-top: 40px;
+    }
+    #sidebar ul.components {
+      padding: 20px 0;
+      border-bottom: 1px solid #47748b;
+    }
+    #sidebar ul li a {
+      padding: 10px 20px;
+      font-size: 1.1em;
+      display: block;
+    }
+    #sidebar ul li a:hover {
+      background: #ffffff;
+      color: #000;
+    }
 
- .p-6 {
-font-size: 1.7rem;
-color: #828deb;
-  }
-.smn, h5 {
-    color: rgb(175, 117, 184);
-    /* color: rgb(255, 255, 255); */
-    font-family: 'Noto Serif Sinhala', serif;
-}
-
-body {
-    background-color: #16011dfc;
-    font-family: 'Poppins', sans-serif; 
-    font-family: 'Noto Serif Sinhala', serif;
-    color: #ffffff;
-     /* padding:0% 3% 10% 3%; s
-	 text-align:center;  */
-}
-
-p {
-    font-family: 'Poppins', sans-serif;
-    font-size: 1.1em;
-    font-weight: 300;
-    line-height: 1.7em;
-    color: #ffffffe8;
-}
-
-a, a:hover, a:focus {
-    color: inherit;
-    text-decoration: none;
-    transition: all 0.3s;
-}
-.box {
-    padding: 15px 10px;
-    background: #23013fbc;
-    border: none;
-    border-radius: 0;
-    margin-bottom: 20px;
-    box-shadow: 1px 1px 2px rgba(105, 0, 100, 0.959);
- 
-}
-.navbar {
-    padding: 15px 10px;
-    background: #34035c;
-    border: none;
-    border-radius: 0;
-    margin-bottom: 20px;
-    box-shadow: 2px 2px 3px rgba(0, 0, 0, 0.959);
-}
-
-.navbar-btn {
-    box-shadow: none;
-    outline: none !important;
-    border: none;
-}
-
-.line {
-    width: 100%;
-    height: 1px;
-    border-bottom: 1px dashed #44047a;
-    margin: 40px 0;
-}
-
-/* ---------------------------------------------------
-    SIDEBAR STYLE
------------------------------------------------------ */
-#sidebar {
-    width: 200px;
-    position: fixed;
-    top: 22px;
-    left: -250px;
-    height: 100vh;
-    z-index: 999;
-    background: #300950c9;
-    color: #dfd4e5;
-    transition: all 0.3s;
-    overflow-y: scroll;
-    box-shadow: 2px 2px 2px rgba(23, 2, 2, 0.998);
-}
-
-#sidebar.active {
-    left: 0;
-}
-/* back Arror key */
-#dismiss {
-    width: 230px;
-    height: 30px;
-    line-height: 35px;
-    text-align: center;
-    background: #80528b;
-    position: absolute;
-    top: 10px;
-    right: 10px;
-    cursor: pointer;
-    -webkit-transition: all 0.3s;
-    -o-transition: all 0.3s;
-    transition: all 0.3s;
-}
-#dismiss:hover {
-    background: #d404c3e5;
-    color: rgba(255, 167, 3, 0.973);
-}
-
-.overlay {
-    position: fixed;
-    width: 100vw;
-    height: 100vh;
-    background: rgba(50, 0, 98, 0.7);
-    z-index: 998;
-    display: none;
-}
-
-#sidebar .sidebar-header {
-    padding: 20px;
-    background: #80528b;
-}
-
-#sidebar ul.components {
-    padding: 20px 0;
-    border-bottom: 1px solid #47748b;
-}
-
-#sidebar ul p {
-    color: #fff;
-    padding: 20px;
-}
-
-#sidebar ul li a {
-    padding: 10px;
-    font-size: 1.0em;
-    display: block;
-}
-#sidebar ul li a:hover {
-    background: #ffffff;
-}
-
-#sidebar ul li.active > a, a[aria-expanded="true"] {
-    color: #c48d8d;
-    background: #300950c9;
-}
-
-a[data-toggle="collapse"] {
-    position: relative;
-} 
-
-/* ---------------------------------------------------
-    CONTENT STYLE
------------------------------------------------------ */
-#content {
-    width: 100%;
-    padding: 20px;
-    min-height: 100vh;
-    transition: all 0.3s;
-    position: absolute;
-    top: 0;
-    right: 0;
-}
-
-.h3 {
+    /* CONTENT STYLE */
+    #content {
+      width: 100%;
+      padding: 15px;
+      min-height: 100vh;
+      transition: all 0.3s;
+    }
+    .h3 { color: #15021f; }
+    .hh { color: #9a18c5ad; font-size: 2.5rem; }
+    .ph { color: rgb(112, 186, 204); font-size: 1.8rem; }
+    h1 { color: #c27800; font-size: 2.5rem; }
     
-    color: #15021f;
-}
+    /* TOP MODE BAR */
+    .mode-container {
+      display: flex;
+      justify-content: flex-end;
+      align-items: center;
+      padding: 10px 15px 0 0;
+    }
+    .mode { font-weight: bold; }
+    .change {
+      cursor: pointer;
+      border: 2px solid #fff;
+      border-radius: 20px;
+      padding: 5px 12px;
+      margin-left: 8px;
+      background: #80528b;
+      transition: all 0.3s;
+    }
+    
+    .box2 {
+      background: #280247bc;
+      padding: 20px;
+      margin-top: 10px;
+      border-radius: 0;
+      box-shadow: 1px 1px 2px rgba(105, 0, 100, 0.959);
+      transition: background-color 0.3s;
+    }
+    .logo {
+      display: inline-block;
+      animation: rotate 50.5s linear infinite;
+    }
+    @keyframes rotate {
+      0% { transform: rotate(0deg); }
+      100% { transform: rotate(360deg); }
+    }
+    
+    @media only screen and (max-width: 767px) { 
+      .logo { width: 6rem; } 
+      h1 { font-size: 2rem; }
+      .hh { font-size: 1.8rem; }
+      .ph { font-size: 1.4rem; }
+      .p-6 { font-size: 1.4rem; }
+      .col-sm-6 { margin-bottom: 20px; }
+      .navbar-btn <span> { display: none; } /* මොබයිල් වලදී පටුන ටෙක්ස්ට් එක සඟවයි */
+    }
+    @media only screen and (min-width: 768px) and (max-width: 1500px) { .logo { width: 10rem; } }
+    @media only screen and (min-width: 1501px) { .logo { width: 12rem; } }
 
-.hh {
-    color: #9a18c5ad;
-    font-size: 2.5rem;
-}
+    /* HOVER DROPDOWN (DESKTOP) & CLICK DROPDOWN (MOBILE) */
+    .dropdown {
+      position: relative;
+    }
+    .dropdown-content {
+      display: none;
+      position: absolute;
+      background-color: #34035c;
+      min-width: 200px;
+      box-shadow: 0px 8px 16px rgba(0,0,0,0.5);
+      z-index: 1000;
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      border-radius: 4px;
+    }
+    @media only screen and (max-width: 767px) {
+      .dropdown-content {
+        position: static;
+        width: 100%;
+        box-shadow: none;
+        background-color: #23013f;
+        padding-left: 15px;
+      }
+    }
+    .dropdown-content li a {
+      color: white !important;
+      padding: 12px 16px;
+      text-decoration: none;
+      display: block;
+    }
+    .dropdown-content li a:hover {
+      background-color: #520b8c;
+    }
+    /* ඩෙස්ක්ටොප් සඳහා පමණක් Hover ක්‍රියාත්මක වේ */
+    @media only screen and (min-width: 768px) {
+      .dropdown:hover .dropdown-content {
+        display: block;
+      }
+    }
 
-.ph {
-    color: rgb(112, 186, 204);
-    font-size: 1.8rem;
-}
-.smm container {
-    color: #004946; 
-} 
-
-
-</style>
-
-   <!-- __________________________________ -->
+    /* ==================== DARK MODE CHANGES ==================== */
+    body.dark {
+      background-color: #121212 !important;
+      color: #e0e0e0 !important;
+    }
+    body.dark .box {
+      background-color: #1e1e1e !important;
+      box-shadow: 1px 1px 4px rgba(0, 0, 0, 0.7);
+    }
+    body.dark .box2 {
+      background-color: #1a1a1a !important;
+      box-shadow: 1px 1px 4px rgba(0, 0, 0, 0.7);
+    }
+    body.dark .navbar {
+      background-color: #2d2d2d !important;
+      box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.8);
+    }
+    body.dark .dropdown-content {
+      background-color: #2d2d2d !important;
+    }
+    body.dark .dropdown-content li a:hover {
+      background-color: #444444 !important;
+    }
+    body.dark p {
+      color: #b0b0b0 !important;
+    }
+    body.dark .p-6 {
+      color: #9fa8da !important;
+    }
+    body.dark #sidebar {
+      background: #1a1a1a !important;
+    }
+    body.dark #sidebar .sidebar-header {
+      background: #2d2d2d !important;
+    }
+  </style>
 </head>
 
-<title>භික්ෂු ප්‍රාතිමෝක්ෂය</title>
+<body>
 
-  <br>
-
-  <div class="mode">
-    Dark mode:
-    <span class="change">OFF</span>
+  <div class="mode-container">
+    <div class="mode">
+      Dark mode: <span class="change">OFF</span>
+    </div>
   </div>
-  <!-- ============================= -->
+
   <div class="container-fluid">
     <div class="row">
       <div class="col-md-12">
-        <div class="container-fluid p-2 align-items-center">
-          <div class="d-flex justify-content-around">
-          </div>
-          <!--dark2 end-->
-          <style>
-           
-            h1 {
-              color: #c27800;
-            }
 
-            .mode {
-              float: right;
-            }
-
-            .change {
-              cursor: pointer;
-              border: 2px solid #161601;
-              border-radius: 50%;
-              width: 20px;
-              text-align: center;
-              padding: 5px;
-              margin-left: 8px;
-            }
-
-            .dark {
-              background-color: #333435;
-              color: #928d8d;
-            }
-          </style>
-
-          <!-- =====================dark End================= -->
-
-          <div class="wrapper">
-            <!-- Sidebar Holder -->
-            <nav id="sidebar">
-              <div id="dismiss">
-                <i class="glyphicon glyphicon-arrow-left"></i>
-              </div>
-
-              <div class="sidebar-header">
-                <br>
-                <center>
-                  <h3 class="h3">භික්ඛු</h3>
-                  <h3 class="h3">ප්‍රාතිමෝක්ෂය</h3>
-                </center>
-              </div>
-
-              <ul class="list-unstyled components">
+        <div class="wrapper">
+          <!-- Sidebar Holder -->
+          <nav id="sidebar">
+            <div id="dismiss"><i class="glyphicon glyphicon-remove"></i></div>
+            <div class="sidebar-header">
+              <center>
+                <h3 class="h3" style="color: #fff;">භික්ඛු</h3>
+                <h3 class="h3" style="color: #fff;">ප්‍රාතිමෝක්ෂය</h3>
+              </center>
+            </div>
+            <ul class="list-unstyled components">
                 <li class="smm active">
                   <a href="index.html" class="list-group-item list-group-item-action bg-primary">ප්‍රධාන මෙනුව</a>
                   <a href="#nidhana" class="list-group-item list-group-item-action bg-primary">1.නිදානුද්දෙසො පඨමො</a>
@@ -304,163 +332,63 @@ a[data-toggle="collapse"] {
                   <a href="#adikarana" class="list-group-item list-group-item-action bg-primary">25.අධිකරණසමථා </a>
             </nav>
 
-<div class="box2">
-            <div id="content">
-              <div class="container-fluid p-5 text-center">
-                  <a class="logo" href="#">
-                    <img class="logo" src="https://i.postimg.cc/sX3pFh2v/logo.png" alt="logo" class="logo"></a>
-              
-                    <style>
-                      .box2 {
-                        background: #280247bc;
-                        height: 320px;
-                        margin-top: 20px;
-                        width: auto;
-                        border: none;
-                        border-radius: 0;
-                        box-shadow: 1px 1px 2px rgba(105, 0, 100, 0.959);
-                      }
-                    .rotate, .logo {
-                      -webkit-transform: rotate(1deg);
-                          transform: rotate(1deg);
-                    
-                      -webkit-animation: rotate 4.5s linear infinite;
-                          animation: rotate 50.5s linear infinite;
-                    
-                      display: inline-block;
-                    }
-                    @-webkit-keyframes rotate {
-                      0% {
-                        -webkit-transform: rotate(0deg);
-                      }
-                      100% {
-                        -webkit-transform: rotate(360deg);
-                      }
-                     }
-                    @keyframes rotate {
-                      0% {
-                        transform: rotate(0deg);
-                      }
-                      100% {
-                        transform: rotate(360deg);
-                      }
-                    }
-                    
-                    /* ්Animation logo end */
-                    
-                    /* ============================================================= */
-                    @media only screen and (min-width: 320px) and (max-width: 640px) {
-                    
-                    .logo {
-                      width: 5rem;		
-                    } 
-                    }
-                
-                    @media only screen and (min-width: 640px) and (max-width: 1500px) {
-                    
-                    .logo {
-                      width: 10rem;		
-                    } 
-                    }
-                
-                    @media only screen and (min-width: 1500px) and (max-width: 2500px) {
-                    
-                    .logo {
-                      width: 15rem;		
-                    } 
-                    }
-                    </style>
-           
-                <!--========= ්Animation end============ -->
 
-                </style>
-                <h1 class="smn">සද්ධර්මරතන මන්දිරය</h1>
+          <div id="content">
+            <div class="box2 text-center">
+              <a target="_blank" href="https://saddharmarathanamandiraya.github.io/home/">
+                <img class="logo" src="https://i.postimg.cc/sX3pFh2v/logo.png" alt="logo">
+              </a>
+              <h1 class="smn">සද්ධර්මරතන මන්දිරය</h1>
+              <h5 class="smn">"විනයො නාම බුද්ධසාසනසස ආයු"</h5>
+            </div>
 
-
-
-                <h5 class="smn">"විනයො නාම බුද්ධසාසනසස ආයු"</h5>
-              </div>
-              <div class="box-fluid p-2 bg-gray text-white text-center">
-
-                <div>
-                  <h2 class="hh">නමො තස්ස භගවතො අරහතො සම්මාසම්බුද්ධස්ස!!!</h2>
-                </div>
-
+            <div class="box text-center">
+              <h2 style="font-size: 1.8rem;">නමො තස්ස භගවතො අරහතො සම්මාසම්බුද්ධස්ස!!!</h2>
               <br>
-                <h1> භික්ඛු පාතිමොක්ඛො </h1>
-              </div>
+              <h1>භික්ඛු පාතිමොක්ඛො</h1>
+            </div>
 
-              <div class="box">
-
-                <!-- nav bar -->
-                <nav class="navbar navbar-default">
-                  <div class="container-fluid">
-                    <div class="smm navbar-header">
-
-                      <button type="button" id="sidebarCollapse" class="btn btn-success navbar-btn">
-                        <i class="glyphicon glyphicon-align-left"></i>
-                        <span>පටුන</span>
-                      </button>
-
-                    </div>
-
-
-                    <!-- ____________________________________________________ -->
+            <div class="box">
+              <!-- Navigation Bar -->
+              <nav class="navbar navbar-default">
+                <div class="container-fluid">
+                  <div class="navbar-header">
+                    <button type="button" id="sidebarCollapse" class="btn btn-success navbar-btn">
+                      <i class="glyphicon glyphicon-align-left"></i> <span>පටුන</span>
+                    </button>
+                    <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#navbar-collapse-1">
+                      <span class="glyphicon glyphicon-align-justify"></span>
+                    </button>
                   </div>
 
-                  <div class="smm container">
-                    <div class="navbar-header">
-                      <button type="button" class="navbar-toggle collapsed" data-toggle="collapse"
-                        data-target="#navbar-collapse-1" aria-expanded="false">
-                        <span class="sr-only">Toggle navigation</span>
-                        <span class="glyphicon glyphicon-align-justify"></span>
-                        <!-- _______________ -->
-                      </button>
-
-                    </div>
-                    <div class="collapse navbar-collapse pull-right" id="navbar-collapse-1">
-                      <ul class="nav navbar-nav navbar-left nav-split nav-pos-right">
-                        
-                        <li><a data-scroll="scrollTo" href="https://saddharmaratanamandiraya.mystrikingly.com/">ප්‍රධාන
-                            මෙනුව</a>
-                        </li>
-                        <li><a data-scroll="scrollTo" href="https://tipitakaweb-netizen.github.io/thripitaka.web/">ත්‍රිපිටකය</a>
+                  <div class="collapse navbar-collapse pull-right" id="navbar-collapse-1">
+                    <ul class="nav navbar-nav">
+                      <li><a href="https://saddharmarathanamandiraya.github.io/home/" target="_blank">ප්‍රධාන මෙනුව</a></li>
+                      <li><a href="https://tipitakaweb-netizen.github.io/thripitaka.web/" target="_blank">ත්‍රිපිටකය</a></li>
+                      <li><a href="https://dhammapadaya.github.io/dhammapadaya/" target="_blank">ධම්මපදය</a></li>
+                      <li><a href="https://visuddhimargaya.github.io/visuddhimargaya/" target="_blank">විශුද්ධි මාර්ගය</a></li>
+                      <li><a href="https://pohoyavannanaa.github.io/pohoyavannana/" target="_blank">පොහොයවණ්ණනා</a></li>
+                      <li><a href="https://saddharmarathanamandiraya.github.io/Bookreader/" target="_blank">සේවා</a></li> 
+                      
+                      <!-- DROPDOWN BUTTON (වෙනත්) -->
+                      <li class="dropdown">
+                        <a href="javascript:void(0)" class="dropbtn" id="mobileDrop">වෙනත් <span class="caret"></span></a>
+                        <ul class="dropdown-content">
+                          <li><a target="_blank" href="https://www.youtube.com/channel/UC_skpXJ9iCXrQTVScOJ0qAQ">යූටියුබ්</a></li>
+                          <li><a target="_blank" href="https://www.facebook.com/profile.php?id=100015283330422">ෆේස්බුක් ගිණුම-1</a></li>
+                          <li><a target="_blank" href="https://www.facebook.com/profile.php?id=100095711822535">ෆේස්බufක් ගිණුම-2</a></li>
+                          <li><a target="_blank" href="https://www.facebook.com/wadagathda.obata.5">ෆේස්බුක් ගිණුම-3</a></li>
+                          <li><a target="_blank" href="https://www.tiktok.com/@saddharmaratana">ටික්ටොක්</a></li>
+                          <li><a target="_blank" href="https://monthcalendar33-star.github.io/calendar/">Online Note Calendar</a></li>
+                        </ul>
                       </li>
-						   </li>
-                        <li><a data-scroll="scrollTo" href="https://tipitakaweb-netizen.github.io/pitaka.web/">ත්‍රිපිටක ධම්මවිඡය</a>
-                      </li>
-                       
-                        <li><a data-scroll="scrollTo" href="https://visuddhimargaya.github.io/visuddhimargaya/">විශුද්ධි
-                            මාර්ගය</a>
-                        </li>
-						   <li><a data-scroll="scrollTo" href="https://saddharmarathanamandiraya.github.io/Dhammapadaya-/">ධම්මපදය</a>
-                        </li>
-						   <li><a data-scroll="scrollTo" href="https://saddharmarathanamandiraya.github.io/Bookreader/">දහම් පොත් කියවන්න</a>
-                        </li>
-                        <li><a data-scroll="scrollTo" href="https://pohoyavannanaa.github.io/pohoyavannana/">පොහොයවණ්ණනා</a>
-                        </li>
-						   <li><a data-scroll="scrollTo" href="https://monthcalendar33-star.github.io/calendar/">කැලැන්ඩර්(දින දර්‍ශනය)</a>
-                        </li>
-						   <li><a data-scroll="scrollTo" href="https://www.facebook.com/people/%E0%B7%83%E0%B6%AF%E0%B7%8A%E0%B6%B0%E0%B6%BB%E0%B7%8A%E0%B6%B8%E0%B6%BB%E0%B6%AD%E0%B6%B1-%E0%B6%B8%E0%B6%B1%E0%B7%8A%E0%B6%AF%E0%B7%92%E0%B6%BB%E0%B6%BA/100095711822535/">FB Page</a>
-                        </li>
-						 <li><a data-scroll="scrollTo" href="https://www.facebook.com/profile.php?id=100015283330422">FB Page</a>
-                        </li>
-                        <li><a data-scroll="scrollTo" href="https://www.tiktok.com/@saddharmaratana">සේවා</a>
-                        </li>
-                        <li><a data-scroll="scrollTo" href="https://www.youtube.com/watch?v=BZ4LJcukdhE">වෙනත්</a>
-                        </li>
-                        </class=>
-                    </div>
-                    <!--/.nav-collapse -->
-                    <!-- ========================================================================================= -->
-
+                    </ul>
                   </div>
+                </div>
+              </nav>
 
-                </nav>
-                <!-- ======================================================================================= -->
-
-
-                <article class="text-dark">
+              <!-- CONTENT TEXTS -->
+             <article class="text-dark">
                   <div class="container-fluid text-dark">
 
                     <div class="container mt-5 "> <!--  margin top -->
@@ -4207,128 +4135,71 @@ a[data-toggle="collapse"] {
                         <p class="ph text-center"><b>භික්ෂු ප්‍රාතිමෝක්ෂය නිමියේය.</b></p>
                       </div>
                     </div>
-                    <div class="col-sm-12 align-items-center">
-                      <a href="index.html">
-                                       <center><button class="btn btn bg-primary"><i class="fa fa-home">  home</i></button></center> </a>
-                                      </div>
-                  </div>
-                  
-                  <!-- _______This div be always under__________________________________________________________________________________ -->
-              </div>
-              <!-- ____________________________________________________________-->
+                   <!-- ===== HOME BUTTON ===== -->
+<div class="col-sm-12 align-items-center" style="display: flex; justify-content: center; align-items: center;">
+    <a href="index.html" class="btn btn-primary" style="display: inline-flex; align-items: center; gap: 8px;">
+        <i class="fa fa-home"></i> Home
+    </a>
+</div>
 
-              <br>
+<!-- ___________________________________-->
+</div> <!--This div be always under -->
+<!-- ___________________________________-->
 
-              <header class="header text-center"><b>Copyright @ 2024 සද්ධර්මරතන මන්දිරය</b></header>
-            </div>
-          </div>
+<br>
 
-          <!-- ===================================================================== -->
+            <!-- FOOTER -->
+            <footer class="text-center" style="padding: 20px 0;">
+              <b>Copyright @ 2026 ශ්‍රී සද්ධර්මරතන මන්දිරය</b>
+            </footer>
 
-          <!-- ================== -->
-          <script src="comn.js"></script>
-          <script src="js/bootstrap.js"></script>
-          <script src="js/bootstrap.bundle.js"></script>
-          <script src="jq/jquery.js"></script>
-          <script src="script.js"></script>
-          <!-- ============my end===================== -->
+          </div> <!-- content End -->
+        </div> <!-- wrapper End -->
 
-          <!-- ========================dark start============================================= -->
-          <script>
-            function myFunction() {
-              var element = document.body;
-              element.dataset.bsTheme =
-                element.dataset.bsTheme == "light" ? "dark" : "light";
+      </div>
+    </div>
+  </div>
+
+  <div class="overlay"></div>
+
+  <!-- JAVASCRIPTS -->
+  <script src="https://code.jquery.com/jquery-1.12.0.min.js"></script>
+  <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/js/bootstrap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/malihu-custom-scrollbar-plugin/3.1.5/jquery.mCustomScrollbar.concat.min.js"></script>
+
+  <script>
+    $(document).ready(function() {
+        $("#sidebar").mCustomScrollbar({ theme: "minimal" });
+
+        $('#dismiss, .overlay').on('click', function() {
+            $('#sidebar').removeClass('active');
+            $('.overlay').fadeOut();
+        });
+
+        $('#sidebarCollapse').on('click', function() {
+            $('#sidebar').addClass('active');
+            $('.overlay').fadeIn();
+        });
+
+        // මොබයිල් වලදී "වෙනත්" ක්ලික් කළ විට ලිස්ට් එක පෙන්වීමට
+        $('#mobileDrop').on('click', function(e) {
+            if ($(window).width() < 768) {
+                e.stopPropagation();
+                $('.dropdown-content').slideToggle();
             }
-            function stepFunction(event) {
-              debugger;
-              var element = document.getElementsByClassName("collapse");
-              for (var i = 0; i < element.length; i++) {
-                if (element[i] !== event.target.ariaControls) {
-                  element[i].classList.remove("show");
-                }
+        });
 
-              }
-          </script>
-
-          <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.6/dist/umd/popper.min.js"
-            integrity="sha384-oBqDVmMz9ATKxIep9tiCxS/Z9fNfEXiDAYTujMAeBAsjFuCZSmKbSSUnQlmh/jp3"
-            crossorigin="anonymous"></script>
-          <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.min.js"
-            integrity="sha384-mQ93GR66B00ZXjt0YO5KlohRA5SY2XofN4zfuZxLkoj1gXtW8ANNCe9d5Y3eG5eD"
-            crossorigin="anonymous"></script>
-          <!-- ======================================dark end=============================== -->
-          <div class="overlay"></div>
-
-
-          <!--====Dark=======-->
-          <!--       <script src=-->
-          <!--"https://cdnjs.cloudflare.com/ajax/libs/jquery/3.4.0/jquery.min.js">-->
-          <!--	</script>-->
-          <!-- jQuery CDN -->
-          <script src="https://code.jquery.com/jquery-1.12.0.min.js"></script>
-          <!-- Bootstrap Js CDN -->
-          <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/js/bootstrap.min.js"></script>
-          <!-- jQuery Custom Scroller CDN -->
-          <script
-            src="https://cdnjs.cloudflare.com/ajax/libs/malihu-custom-scrollbar-plugin/3.1.5/jquery.mCustomScrollbar.concat.min.js"></script>
-
-          <script type="text/javascript">
-    $(document).ready(function () {
-      $("#sidebar").mCustomScrollbar({
-        theme: "minimal"
-      });
-
-      $('#dismiss, .overlay').on('click', function () {
-        $('#sidebar').removeClass('active');
-        $('.overlay').fadeOut();
-      });
-
-      $('#sidebarCollapse').on('click', function () {
-        $('#sidebar').addClass('active');
-        $('.overlay').fadeIn();
-        $('.collapse.in').toggleClass('in');
-        $('a[aria-expanded=true]').attr('aria-expanded', 'false');
-      });
+        // DARK MODE TOGGLE FUNCTION
+        $(".change").on("click", function() {
+            if ($("body").hasClass("dark")) {
+                $("body").removeClass("dark");
+                $(".change").text("OFF").css("background", "#80528b");
+            } else {
+                $("body").addClass("dark");
+                $(".change").text("ON").css("background", "#222");
+            }
+        });
     });
-          </script>
-          <!--==========dark==========-->
-          <script>
-    $(".change").on("click", function () {
-      if ($("body").hasClass("dark")) {
-        $("body").removeClass("dark");
-        $(".change").text("OFF");
-      } else {
-        $("body").addClass("dark");
-        $(".change").text("ON");
-      }
-    });
-          </script>
-          <!--===========dark========-->
-          <!-- =========================== -->
-          <script>
-              function myFunction() {
-                var element = document.body;
-                element.dataset.bsTheme =
-                  element.dataset.bsTheme == "light" ? "dark" : "light";
-              }
-              function stepFunction(event) {
-                debugger;
-                var element = document.getElementsByClassName("collapse");
-                for (var i = 0; i < element.length; i++) {
-                  if (element[i] !== event.target.ariaControls) {
-                    element[i].classList.remove("show");
-                  }
-                }
-              }
-          </script>
-
-          <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.6/dist/umd/popper.min.js"
-            integrity="sha384-oBqDVmMz9ATKxIep9tiCxS/Z9fNfEXiDAYTujMAeBAsjFuCZSmKbSSUnQlmh/jp3"
-            crossorigin="anonymous"></script>
-          <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.min.js"
-            integrity="sha384-mQ93GR66B00ZXjt0YO5KlohRA5SY2XofN4zfuZxLkoj1gXtW8ANNCe9d5Y3eG5eD"
-            crossorigin="anonymous"></script>
+  </script>
 </body>
-
 </html>
